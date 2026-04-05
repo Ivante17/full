@@ -1,4 +1,7 @@
 #EXTM3U
+
+#EXTM3U x-tvg-guide="https://raw.githubusercontent.com/dvds1151/AR-TV/main/epg/artv-guide.xml" tv-test="arg.m3u"
+
 #EXTINF:0,LA NACION +
 #EXTGRP:Bics Extra
 http://190.7.19.197:232/play/a043/index.m3u8
