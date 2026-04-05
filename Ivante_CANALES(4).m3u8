@@ -1,0 +1,424 @@
+#EXTM3U
+#EXTINF:0,LA NACION +
+#EXTGRP:Bics Extra
+http://190.7.19.197:232/play/a043/index.m3u8
+#EXTINF:0,AMERICA TV              (O CANAL 18)
+#EXTGRP:Bics Extra
+http://45.5.151.62:8000/play/a00f/index.m3u8
+#EXTINF:0,TN AR
+#EXTGRP:Bics Extra
+http://190.7.19.197:232/play/a03l/index.m3u8
+#EXTINF:0,A24
+#EXTGRP:Bics Extra
+http://181.13.252.102:8000/play/a01o/index.m3u8
+#EXTINF:0,C5N
+#EXTGRP:Bics Extra
+http://190.7.19.197:232/play/a040/index.m3u8
+#EXTINF:0,CRONICA TV
+#EXTGRP:Bics Extra
+http://181.13.252.102:8000/play/a01q/index.m3u8
+#EXTINF:0,TELEVISIÓN PÚBLICA
+#EXTGRP:Bics Extra
+http://190.7.19.197:232/play/a03c/index.m3u8
+#EXTINF:0,AR 12
+#EXTGRP:Bics Extra
+http://190.7.19.197:232/play/a00o/index.m3u8
+#EXTINF:0,EL NUEVE    (O CANAL 19)
+#EXTGRP:Bics Extra
+http://201.217.246.42:44310/Live/b10474c9b1ba4a0986b574d1211c065b/local-16.playlist.m3u8
+#EXTINF:0,CANAL 26
+#EXTGRP:Bics Extra
+http://181.209.37.74:8001/play/a05x/index.m3u8
+#EXTINF:0,TELEFE
+#EXTGRP:Bics Extra
+http://190.7.19.197:232/play/a059/index.m3u8
+#EXTINF:0,CANAL DE LA CIUDAD
+#EXTGRP:Bics Extra
+http://190.7.19.197:232/play/a01j/index.m3u8
+#EXTINF:0,EL TRECE TV
+#EXTGRP:Bics Extra
+http://190.7.19.197:232/play/a05a/index.m3u8
+#EXTINF:0,GOURMET
+#EXTGRP:Bics Extra
+http://181.13.252.102:8000/play/a06w/index.m3u8
+#EXTINF:0,LATINA TV
+#EXTGRP:Bics Extra
+https://stratus.stream.cespi.unlp.edu.ar/hls/tvunlp.m3u8
+#EXTINF:0,CANAL MAGAZINE
+#EXTGRP:Bics Extra
+http://181.13.252.102:8000/play/a02h/index.m3u8
+#EXTINF:0,NET TV
+#EXTGRP:Bics Extra
+http://190.7.19.197:232/play/a095/index.m3u8
+#EXTINF:0,AMERICA TV (ALTERNATIVO-DELAY)
+#EXTGRP:Bics Extra
+http://181.13.252.102:8000/play/a055/index.m3u8
+#EXTINF:0,EL NUEVE (OPCION 2)
+#EXTGRP:Bics Extra
+http://190.7.19.197:232/play/a03k/index.m3u8
+#EXTINF:0,GARAGE TV
+#EXTGRP:Bics Extra
+http://190.7.19.197:232/play/a034/index.m3u8
+#EXTINF:0,ENCUENTRO
+#EXTGRP:Bics Extra
+http://190.7.19.197:232/play/a013/index.m3u8
+#EXTINF:0,LIFETIME
+#EXTGRP:Bics Extra
+http://177.53.153.207:8000/play/a025/index.m3u8
+#EXTINF:0,THE WALKING DEAD 24/7
+#EXTGRP:Bics Extra
+http://tv.proyectox.vip:8080/carbajaleon1/42c048147790/164972
+#EXTINF:0,PADRE DE FAMILIA 24/7
+#EXTGRP:Bics Extra
+http://canal-pro.xyz:8080/patriciovera/vera1318/253529
+#EXTINF:0,SOUTH PARK 24/7
+#EXTGRP:Bics Extra
+http://live.detodotvplay.com:8080/Luisrsv22/29KbMrbNCVWh/298805.m3u8
+#EXTINF:0,LOS SIMPSONS 1-5
+#EXTGRP:Bics Extra
+http://srv3.zcast.com.br/sim1al5/sim1al5/playlist.m3u8
+#EXTINF:0,LOS SIMPSONS 24/7
+#EXTGRP:Bics Extra
+http://srv3.zcast.com.br/sim6al10/sim6al10/playlist.m3u8
+#EXTINF:0,Dr HOUSE 24/7
+#EXTGRP:Bics Extra
+http://canal-pro.xyz:8080/live/patriciovera/vera1318/250477.ts
+#EXTINF:0,PELIS DE TERROR 24/7
+#EXTGRP:Bics Extra
+http://canal-pro.xyz:8080/patriciovera/vera1318/54700
+#EXTINF:0,ALF 24/7
+#EXTGRP:Bics Extra
+http://planettvweb.com:8091/AraceliNun/QPLN8204an/16430
+#EXTINF:0,EL CHAVO DEL 8 - 24/7
+#EXTGRP:Bics Extra
+http://canal-pro.xyz:8080/live/patriciovera/vera1318/250478.ts
+#EXTINF:0,MALCOM ITM 24/7
+#EXTGRP:Bics Extra
+http://ultrax.online:8080/live/patriciovera/vera1318/250578.ts
+#EXTINF:0,3 CHIFLADOS 24/7
+#EXTGRP:Bics Extra
+http://tv.proyectox.vip:8080/carbajaleon1/42c048147790/177132
+#EXTINF:0,CARTOON NETWORK
+#EXTGRP:Bics Extra
+http://38.190.101.128:2233/play/a1gz/index.m3u8
+#EXTINF:0,NICKELODEON
+#EXTGRP:Bics Extra
+http://38.190.101.128:2233/play/a1b7/index.m3u8
+#EXTINF:0,CANAL 13 San Juan (no 24/7)
+#EXTGRP:Bics Extra
+https://stream.arcast.host:8443/mp/mp/chunklist_w1693148892.m3u8?WebM3UCL
+#EXTINF:0,CINCO TV
+#EXTGRP:Bics Extra
+https://live2.tensila.com/1-1-1.power-tv/hls/live/mystream.m3u8
+#EXTINF:0,COSMOS TV
+#EXTGRP:Bics Extra
+https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
+#EXTINF:0,ASTEC TV
+#EXTGRP:Bics Extra
+http://181.209.37.74:8001/play/a0e4/index.m3u8
+#EXTINF:0,NEO TV
+#EXTGRP:Bics Extra
+https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
+#EXTINF:0,NEOX TV
+#EXTGRP:Bics Extra
+https://neoxtv.digitalnoa.com.ar/memfs/57ccca32-78e8-43e1-b023-a40906492f5e.m3u8
+#EXTINF:0,Bayres TV (NO24/7)
+#EXTGRP:Bics Extra
+https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
+#EXTINF:0,DISNEY+ EVENTOS
+#EXTGRP:Bics Extra
+http://201.217.246.42:44310/Live/b10474c9b1ba4a0986b574d1211c065b/local-01.playlist.m3u8
+#EXTINF:0,DISNEY EVENTOS 2
+#EXTGRP:Bics Extra
+http://201.217.246.42:44310/Live/b10474c9b1ba4a0986b574d1211c065b/local-03.playlist.m3u8
+#EXTINF:0,STAR+      
+#EXTGRP:Bics Extra
+http://190.7.19.197:232/play/a05w/index.m3u8
+#EXTINF:0,FX
+#EXTGRP:Bics Extra
+http://138.121.114.91:8000/play/a070/index.m3u8
+#EXTINF:0,CINECANAL
+#EXTGRP:Bics Extra
+http://181.13.252.102:8000/play/a07b/index.m3u8
+#EXTINF:0,CINEMAX
+#EXTGRP:Bics Extra
+http://201.217.246.42:44310/Live/b10474c9b1ba4a0986b574d1211c065b/local-61.playlist.m3u8
+#EXTINF:0,SONY TV
+#EXTGRP:Bics Extra
+http://190.7.19.197:232/play/a01g/index.m3u8
+#EXTINF:0,SONY MOVIES
+#EXTGRP:Bics Extra
+http://177.53.153.207:8000/play/a00n/index.m3u8
+#EXTINF:0,AMC  ik
+#EXTGRP:Bics Extra
+http://181.78.7.90:12500/play/a0j2/index.m3u8
+#EXTINF:0,TNT
+#EXTGRP:Bics Extra
+http://190.238.43.117:8000/play/a006/index.m3u8
+#EXTINF:0,TNT NOVELAS
+#EXTGRP:Bics Extra
+http://38.190.101.128:2233/play/a1ir/index.m3u8
+#EXTINF:0,TNT SERIES
+#EXTGRP:Bics Extra
+http://45.5.151.62:8000/play/a01p/index.m3u8
+#EXTINF:0,USA NETWORK
+#EXTGRP:Bics Extra
+http://38.190.101.128:2233/play/a0wo/index.m3u8
+#EXTINF:0,STUDIO Universal
+#EXTGRP:Bics Extra
+http://38.190.101.128:2233/play/a0zu/index.m3u8
+#EXTINF:0,AMC SERIES
+#EXTGRP:Bics Extra
+http://45.5.151.62:8000/play/a01w/index.m3u8
+#EXTINF:0,WARNER
+#EXTGRP:Bics Extra
+http://181.209.37.74:8001/play/a09d/index.m3u8
+#EXTINF:0,SPACE
+#EXTGRP:Bics Extra
+http://45.5.151.62:8000/play/a016/index.m3u8
+#EXTINF:0,CINE AR
+#EXTGRP:Bics Extra
+http://138.121.114.91:8000/play/a069/index.m3u8
+#EXTINF:0,UNIVERSAL STUDIOS
+#EXTGRP:Bics Extra
+http://45.5.117.99:8000/play/a0ih/index.m3u8
+#EXTINF:0,UNIVERSAL COMEDY
+#EXTGRP:Bics Extra
+http://45.5.117.99:8000/play/a0i5/index.m3u8
+#EXTINF:0,UNIVERSAL CINEMA
+#EXTGRP:Bics Extra
+http://45.5.117.99:8000/play/a0kt/index.m3u8
+#EXTINF:0,UNIVERSAL PREMIERE
+#EXTGRP:Bics Extra
+http://181.119.111.25:4000/play/a0fa/index.m3u8
+#EXTINF:0,UNIVERSAL CRIME
+#EXTGRP:Bics Extra
+http://181.119.111.25:4000/play/a0gz/index.m3u8
+#EXTINF:0,Europa Europa
+#EXTGRP:Bics Extra
+http://38.156.13.106:8888/play/a01y/index.m3u8
+#EXTINF:0,HBO--------new
+#EXTGRP:Bics Extra
+http://38.250.127.17:9800/play/a08w/index.m3u8
+#EXTINF:0,HBO 2
+#EXTGRP:Bics Extra
+http://38.190.101.128:2233/play/a0xp/index.m3u8
+#EXTINF:0,HBO +
+#EXTGRP:Bics Extra
+http://38.210.105.10:8000/play/a07m/index.m3u8
+#EXTINF:0,HBO SIGNATURE
+#EXTGRP:Bics Extra
+http://38.44.109.41:8003/play/a0fw/index.m3u8
+#EXTINF:0,HBO FAMILY
+#EXTGRP:Bics Extra
+http://38.210.105.10:8000/play/a03p/index.m3u8
+#EXTINF:0,HBO POP
+#EXTGRP:Bics Extra
+http://38.210.105.10:8000/play/a0fp/index.m3u8
+#EXTINF:0,HBO XTREME
+#EXTGRP:Bics Extra
+http://38.190.101.128:2233/play/a00p/index.m3u8
+#EXTINF:0,HBO MUNDI
+#EXTGRP:Bics Extra
+http://181.78.7.90:12500/play/a0gt/index.m3u8
+#EXTINF:0,FILM AND ARTS
+#EXTGRP:Bics Extra
+http://148.222.230.201:8000/play/a0s9/index.m3u8
+#EXTINF:0,mi PELICULA
+#EXTGRP:Bics Extra
+http://148.222.230.201:8000/play/a0k0/index.m3u8
+#EXTINF:0,CLARO cinema
+#EXTGRP:Bics Extra
+http://217.26.190.76:8888/play/a04z/index.m3u8
+#EXTINF:0,ADULT SWIM
+#EXTGRP:Bics Extra
+http://217.26.190.76:8888/play/a0j7/index.m3u8
+#EXTINF:0,PASIONES
+#EXTGRP:Bics Extra
+http://217.26.190.76:8888/play/a0ic/index.m3u8
+#EXTINF:0,E ENTERTAINMENT
+#EXTGRP:Bics Extra
+http://148.222.230.201:8000/play/a0qd/index.m3u8
+#EXTINF:0,GOLDEN
+#EXTGRP:Bics Extra
+http://190.108.89.228:8000/play/a0eb/index.m3u8
+#EXTINF:0,GOLDEN PLUS
+#EXTGRP:Bics Extra
+http://192.141.98.91:8000/play/a17c/index.m3u8
+#EXTINF:0,GOLDEN PREMIER
+#EXTGRP:Bics Extra
+http://217.26.190.76:8888/play/a0jk/index.m3u8
+#EXTINF:0,GOLDEN EDGE
+#EXTGRP:Bics Extra
+http://148.222.230.201:8000/play/a0iu/index.m3u8
+#EXTINF:0,AyE
+#EXTGRP:Bics Extra
+http://148.222.230.201:8000/play/a0ic/index.m3u8
+#EXTINF:0,AXN
+#EXTGRP:Bics Extra
+http://148.222.230.201:8000/play/a0kp/index.m3u8
+#EXTINF:0,TCM
+#EXTGRP:Bics Extra
+http://181.119.111.25:4000/play/a0de/index.m3u8
+#EXTINF:0,VOLVER
+#EXTGRP:Bics Extra
+http://138.121.114.91:8000/play/a066/index.m3u8
+#EXTINF:0,COMEDY CENTRAL
+#EXTGRP:Bics Extra
+http://181.13.252.102:8000/play/a02x/index.m3u8
+#EXTINF:0,DISCOVERY CHANNEL
+#EXTGRP:Bics Extra
+http://181.13.252.102:8000/play/a07i/index.m3u8
+#EXTINF:0,DISCOVERY TURBO
+#EXTGRP:Bics Extra
+http://181.13.252.102:8000/play/a01w/index.m3u8
+#EXTINF:0,DISCOVERY HyH
+#EXTGRP:Bics Extra
+http://181.13.252.102:8000/play/a07h/index.m3u8
+#EXTINF:0,DISCOVERY Sci
+#EXTGRP:Bics Extra
+http://148.222.230.197:8000/play/a0ol/index.m3u8
+#EXTINF:0,HGTV
+#EXTGRP:Bics Extra
+http://38.44.109.41:8003/play/a0eu/index.m3u8
+#EXTINF:0,ANIMAL PLANET
+#EXTGRP:Bics Extra
+http://38.250.127.17:9800/play/a09t/index.m3u8
+#EXTINF:0,HISTORY
+#EXTGRP:Bics Extra
+http://38.210.105.10:8000/play/a033/index.m3u8
+#EXTINF:0,HISTORY 2
+#EXTGRP:Bics Extra
+http://38.210.105.10:8000/play/a0dt/index.m3u8
+#EXTINF:0,NAT GEO
+#EXTGRP:Bics Extra
+http://38.210.105.10:8000/play/a037/index.m3u8
+#EXTINF:0,TYC SPORTS HD
+#EXTGRP:Bics Extra
+https://live-04-11-tyc24.vodgc.net/tyc24/index_tyc24_1080.m3u8
+#EXTINF:0,TYC SPORTS INT
+#EXTGRP:Bics Extra
+http://177.53.153.207:8000/play/a005/index.m3u8
+#EXTINF:0,ESPN 1
+#EXTGRP:Bics Extra
+http://177.53.153.207:8000/play/a00j/index.m3u8
+#EXTINF:0,ESPN 2
+#EXTGRP:Bics Extra
+http://45.238.54.67:8000/play/a051/index.m3u8
+#EXTINF:0,ESPN 3
+#EXTGRP:Bics Extra
+http://45.238.54.67:8000/play/a053/index.m3u8
+#EXTINF:0,ESPN PREMIUM  (((A1))
+#EXTGRP:Bics Extra
+http://138.121.114.91:8000/play/a086/index.m3u8
+#EXTINF:0,ESPN PREMIUM OP2 mag
+#EXTGRP:Bics Extra
+http://45.238.54.67:8000/play/a031/index.m3u8
+#EXTINF:0,ESPN PREMIUM OP3   ((thc)))
+#EXTGRP:Bics Extra
+http://190.7.19.197:232/play/a038/index.m3u8
+#EXTINF:0,ESPN PREMIUM OP4 (sensa77))
+#EXTGRP:Bics Extra
+http://201.218.140.30:9000/play/a096
+#EXTINF:0,ESPN PREMIUM OP5 (calch)181.209
+#EXTGRP:Bics Extra
+http://181.209.37.74:8001/play/a086/index.m3u8
+#EXTINF:0,ESPN PREMIUM 6 (chac)
+#EXTGRP:Bics Extra
+http://181.13.252.102:8000/play/a078/index.m3u8
+#EXTINF:0,DIRECTV 1
+#EXTGRP:Bics Extra
+http://179.63.6.12:9000/play/a01k
+#EXTINF:0,DIRECTV 1 ((kstv))
+#EXTGRP:Bics Extra
+http://kstv.us:8080/live/N427DpynGE/7049166651/47096.ts
+#EXTINF:0,FOX SPORTS 1 EU (DAZN)
+#EXTGRP:Bics Extra
+http://liketv.pro:80/User1626/28TM4MEU66/158.m3u8
+#EXTINF:0,TNT SPORTS        thc
+#EXTGRP:Bics Extra
+http://190.7.19.197:232/play/a037/index.m3u8
+#EXTINF:0,TNT SPORTS OP2 (s-chac)
+#EXTGRP:Bics Extra
+http://181.13.252.102:8000/play/a0bc/index.m3u8
+#EXTINF:0,TNT SPORTS OP3 (mag)
+#EXTGRP:Bics Extra
+http://45.238.54.67:8000/play/a02n/index.m3u8
+#EXTINF:0,TNT SPORTS OP4  A1
+#EXTGRP:Bics Extra
+http://138.121.114.91:8000/play/a06z/index.m3u8
+#EXTINF:0,TNT SPORTS OP5    sao
+#EXTGRP:Bics Extra
+http://181.209.37.74:8001/play/a06z/index.m3u8
+#EXTINF:0,TNT SPORTS OP6 ((live))
+#EXTGRP:Bics Extra
+http://45.225.68.1:8532/Live/664e122a96a9fd7e31cc1aad316b5d8e/local-ch26.playlist.m3u8
+#EXTINF:0,FOX SPORTS 1
+#EXTGRP:Bics Extra
+http://177.53.153.207:8000/play/a008/index.m3u8
+#EXTINF:0,FOX SPORTS 2
+#EXTGRP:Bics Extra
+http://177.53.153.207:8000/play/a006/index.m3u8
+#EXTINF:0,FOX SPORTS 3
+#EXTGRP:Bics Extra
+http://177.53.153.207:8000/play/a001/index.m3u8
+#EXTINF:0,SKY SPORTS F1 (INDYCAR Y F1)
+#EXTGRP:Bics Extra
+http://panelguys.top:8080/live/fht9tQ/570783/1846.m3u8
+#EXTINF:0,DIRECTV SPORTS OP3 (co)
+#EXTGRP:Bics Extra
+http://157.100.9.51:8000/play/abc1
+#EXTINF:0,DIRECTV SPORTS 2
+#EXTGRP:Bics Extra
+http://kstv.us:8080/live/N427DpynGE/7049166651/47095.ts
+#EXTINF:0,DEPORTV
+#EXTGRP:Bics Extra
+http://181.13.252.102:8000/play/a06h/index.m3u8
+#EXTINF:0,MTV ARG
+#EXTGRP:Bics Extra
+http://45.5.151.62:8000/play/a08e/index.m3u8
+#EXTINF:0,HTV
+#EXTGRP:Bics Extra
+http://181.209.37.74:8001/play/a06t/index.m3u8
+#EXTINF:0,MI musica HITS
+#EXTGRP:Bics Extra
+http://190.238.43.117:8000/play/a075/index.m3u8
+#EXTINF:0,QUIERO
+#EXTGRP:Bics Extra
+http://181.13.252.102:8000/play/a02n/index.m3u8
+#EXTINF:0,STINGRAY CONCERT
+#EXTGRP:Bics Extra
+http://192.141.98.91:8000/play/a1lz/index.m3u8
+#EXTINF:0,CONCIERTOS CHANNEL
+#EXTGRP:Bics Extra
+http://45.5.117.99:8000/play/a02r/index.m3u8
+#EXTINF:0,Totalmusic CONCERTS
+#EXTGRP:Bics Extra
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:0,Totalmusic
+#EXTGRP:Bics Extra
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:0,Totalmusic 80s
+#EXTGRP:Bics Extra
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:0,Totalmusic DANCE
+#EXTGRP:Bics Extra
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:0,SIN LIMITES
+#EXTGRP:Bics Extra
+http://181.119.111.25:4000/play/a0da/index.m3u8
+#EXTINF:0,DANCE HITS 80S
+#EXTGRP:Bics Extra
+http://dancehits80.denvs.ru:8080/index.m3u8
+#EXTINF:0,Vclassic TV
+#EXTGRP:Bics Extra
+https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8
+#EXTINF:0,MUZZIK FLASHBACK
+#EXTGRP:Bics Extra
+https://lightning-now80s-rakuten.amagi.tv/playlist480p.m3u8
+#EXTINF:0,NOWS ROCK   (Inestable)
+#EXTGRP:Bics Extra
+https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:0,PRUEBAS - TEST CHANNEL   (9)
+#EXTGRP:Bics Extra
+https://raw.githubusercontent.com/MachineSystems/archived_m3u8/main/america_hls.m3u8
