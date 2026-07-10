@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"
 
 #EXTM3U x-tvg-guide="https://raw.githubusercontent.com/dvds1151/AR-TV/main/epg/artv-guide.xml" tv-test="arg.m3u"
 
@@ -398,7 +398,6 @@ http://192.141.98.91:8000/play/a1lz/index.m3u8
 http://181.119.108.43:9001/play/a0ol/index.m3u8
 #EXTINF:0,Totalmusic CONCERTS
 #EXTGRP:Bics Extra
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:0,total music
 #EXTGRP:Bics Extra
