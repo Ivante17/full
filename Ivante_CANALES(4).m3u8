@@ -39,7 +39,7 @@ http://138.59.227.20:8000/play/a08a/index.m3u8
 #EXTINF:0,CANAL DE LA CIUDAD
 #EXTGRP:Bics Extra
 http://190.7.19.197:232/play/a01j/index.m3u8
-#EXTINF:0,CANAL 13
+#EXTINF:0,Canal 13
 #EXTGRP:Bics Extra
 http://138.59.227.20:8000/play/a07b/index.m3u8
 #EXTINF:0,GOURMET
@@ -398,10 +398,11 @@ http://192.141.98.91:8000/play/a1lz/index.m3u8
 http://181.119.108.43:9001/play/a0ol/index.m3u8
 #EXTINF:0,Totalmusic CONCERTS
 #EXTGRP:Bics Extra
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:0,MAGIC TV
+#EXTINF:0,total music
 #EXTGRP:Bics Extra
-https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:0,REBEL
 #EXTGRP:Bics Extra
 https://dash3.antik.sk/live/test_rebel/playlist.m3u8
